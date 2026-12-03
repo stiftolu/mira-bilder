@@ -1,8 +1,8 @@
 {
  "_fehlversuche": {},
  "_schluessel_geprueft": {
-  "datum": "2026-12-02",
-  "uhr": "12:15",
+  "datum": "2026-12-03",
+  "uhr": "14:35",
   "konto": "mira_sommerfeld_"
  },
  "_container": {},
@@ -414,6 +414,16 @@
  "Tag-19 story 21-00_T19-story-2100-sofalehne-zopf-auf.png": {
   "id": "18156000043551547",
   "zeit": "2026-12-01T21:01:57+01:00",
+  "telegram": "ok"
+ },
+ "Tag-20 story 10-00_training-16-mallorca-pool.jpg": {
+  "id": "17949637041378476",
+  "zeit": "2026-12-03T14:36:30+01:00",
+  "telegram": "ok"
+ },
+ "Tag-20 story 14-00_T20-story-1400-sofa-laptop.png": {
+  "id": "17922632400530459",
+  "zeit": "2026-12-03T14:37:09+01:00",
   "telegram": "ok"
  }
 }
